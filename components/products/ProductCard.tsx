@@ -53,13 +53,13 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
           )}
 
           {/* Category badge */}
-          <span className="absolute top-4 left-4 px-3 py-1 rounded-full bg-ink/60 backdrop-blur-sm text-xs text-cream/70 border border-white/10">
+          <span className="absolute top-2 md:top-4 left-2 md:left-4 px-2 md:px-3 py-0.5 md:py-1 rounded-full bg-ink/60 backdrop-blur-sm text-[10px] md:text-xs text-cream/70 border border-white/10">
             {product.subCategory || product.category}
           </span>
 
           {/* Material badge */}
           {product.material && (
-            <span className="absolute top-4 right-4 px-3 py-1 rounded-full bg-cinnabar/20 text-xs text-cinnabar-light border border-cinnabar/20">
+            <span className="absolute top-2 md:top-4 right-2 md:right-4 px-2 md:px-3 py-0.5 md:py-1 rounded-full bg-cinnabar/20 text-[10px] md:text-xs text-cinnabar-light border border-cinnabar/20">
               {product.material.includes("\u7EA2\u7802") ? "Red Sand" : product.material.includes("\u7D2B\u91D1") ? "Purple-Gold" : "Imperial"}
             </span>
           )}
@@ -72,23 +72,22 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
       </Link>
 
       {/* Info */}
-      <div className="p-5 space-y-3">
+      <div className="p-3 md:p-5 space-y-2 md:space-y-3">
         <Link href={`/products/${product.id}`}>
-          <h3 className="font-serif-sc font-bold text-base text-cream group-hover:text-gold transition-colors leading-snug">
+          <h3 className="font-serif-sc font-bold text-sm md:text-base text-cream group-hover:text-gold transition-colors leading-snug line-clamp-2">
             {product.nameEn}
           </h3>
-          <p className="text-xs text-stone mt-1 line-clamp-1 font-serif-sc">{product.name}</p>
         </Link>
 
         {/* Price row */}
-        <div className="flex items-end justify-between pt-1">
+        <div className="flex items-end justify-between pt-0.5 md:pt-1">
           <Price rmb={product.pricing.rmb} size="default" />
           {product.weight && (
-            <span className="text-xs text-stone/50">{product.weight}</span>
+            <span className="text-[10px] md:text-xs text-stone/50">{product.weight}</span>
           )}
         </div>
 
-        {/* Add to cart */}
+        {/* Add to cart - mobile: always visible, desktop: hover */}
         <button
           onClick={(e) => {
             e.preventDefault();
@@ -100,7 +99,7 @@ export function ProductCard({ product, index }: { product: Product; index: numbe
             });
             window.dispatchEvent(new CustomEvent("open-cart"));
           }}
-          className="w-full py-2 rounded-lg border border-white/10 text-cream/50 hover:text-cinnabar hover:border-cinnabar/40 text-xs font-medium tracking-wider uppercase transition-all opacity-0 group-hover:opacity-100"
+          className="w-full py-1.5 md:py-2 rounded-lg border border-white/10 text-cream/50 hover:text-cinnabar hover:border-cinnabar/40 text-[10px] md:text-xs font-medium tracking-wider uppercase transition-all md:opacity-0 md:group-hover:opacity-100"
         >
           Add to Cart
         </button>

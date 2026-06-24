@@ -48,37 +48,37 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="relative h-screen flex items-end overflow-hidden">
+      <section className="relative h-[90vh] md:h-screen flex items-end overflow-hidden">
         <div className="absolute inset-0">
           <Image
             src="/hero-cinnabar.png"
             alt="Cinnabar necklace"
             fill
-            className="object-cover object-center"
+            className="object-cover object-[center_35%] sm:object-center"
             priority
             sizes="100vw"
           />
-          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/40 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/50 to-transparent md:via-ink/40" />
         </div>
 
-        <div className="relative z-10 w-full pb-16 md:pb-24 px-6 md:px-16 max-w-7xl mx-auto">
-          <div className="max-w-xl space-y-6 animate-fade-up">
-            <p className="text-gold-light/60 font-serif-sc tracking-[0.35em] text-xs md:text-sm uppercase">
+        <div className="relative z-10 w-full pb-10 md:pb-24 px-4 md:px-16 max-w-7xl mx-auto">
+          <div className="max-w-xl space-y-4 md:space-y-6 animate-fade-up">
+            <p className="text-gold-light/60 font-serif-sc tracking-[0.35em] text-[10px] md:text-sm uppercase">
               Cinnabar &amp; Soul
             </p>
-            <h1 className="font-serif-sc font-light text-4xl sm:text-5xl md:text-6xl leading-tight tracking-wide text-cream">
+            <h1 className="font-serif-sc font-light text-3xl md:text-6xl leading-tight tracking-wide text-cream">
               Timeless in Stone
               <br />
-              <span className="text-gold-light/80 italic font-normal">
-                Earth&apos;s oldest vermilion, worn close
+              <span className="text-gold-light/80 italic font-normal text-xl md:text-5xl">
+                Earth&apos;s oldest vermilion
               </span>
             </h1>
-            <p className="text-cream/50 text-sm md:text-base leading-relaxed max-w-md">
+            <p className="text-cream/50 text-xs md:text-base leading-relaxed max-w-xs md:max-w-md">
               Handcrafted cinnabar jewelry from Tongren, Guizhou
               &mdash; where earth&apos;s oldest vermilion meets quiet elegance.
             </p>
-            <div className="flex gap-4 pt-2">
-              <Button href="/products" variant="primary">Explore Collection</Button>
+            <div className="flex gap-3 md:gap-4 pt-1 md:pt-2">
+              <Button href="/products" variant="primary">Explore</Button>
               <Button href="#story" variant="outline">Our Story</Button>
             </div>
           </div>
@@ -91,8 +91,8 @@ export default function HomePage() {
       </section>
 
       {/* Brand Story */}
-      <section id="story" className="py-24 md:py-32 px-6 bg-ink-light">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 md:gap-24 items-center">
+      <section id="story" className="py-16 md:py-32 px-4 md:px-6 bg-ink-light">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-24 items-center">
           <div className="relative aspect-[4/5] rounded-2xl overflow-hidden order-2 md:order-1">
             <Image
               src="/brand-visual.jpg"
@@ -104,21 +104,21 @@ export default function HomePage() {
             <div className="absolute inset-0 bg-gradient-to-t from-ink/30 to-transparent" />
           </div>
 
-          <div className="space-y-8 order-1 md:order-2">
+          <div className="space-y-5 md:space-y-8 order-1 md:order-2">
             <div>
-              <p className="text-gold/60 font-serif-sc tracking-[0.3em] text-xs uppercase mb-4">
+              <p className="text-gold/60 font-serif-sc tracking-[0.3em] text-[10px] md:text-xs uppercase mb-3 md:mb-4">
                 Brand Story
               </p>
-              <h2 className="font-serif-sc font-bold text-3xl md:text-4xl text-cream leading-tight">
+              <h2 className="font-serif-sc font-bold text-2xl md:text-4xl text-cream leading-tight">
                 Born from the Earth
                 <br />
-                <span className="text-gold-light/70 italic font-normal">
+                <span className="text-gold-light/70 italic font-normal text-lg md:text-3xl">
                   Shaped by tradition
                 </span>
               </h2>
             </div>
 
-            <div className="space-y-5 text-stone text-sm leading-relaxed">
+            <div className="space-y-3 md:space-y-5 text-stone text-xs md:text-sm leading-relaxed">
               <p>
                 Cinnabar &amp; Soul was born in Tongren, Guizhou &mdash; China&apos;s
                 legendary cinnabar capital, where vermilion veins run through mountains
@@ -139,20 +139,20 @@ export default function HomePage() {
               </p>
             </div>
 
-            <div className="flex items-center gap-6 pt-2">
+            <div className="flex items-center gap-4 md:gap-6 pt-1 md:pt-2">
               <div className="text-center">
-                <p className="text-2xl font-bold text-gold font-mono">2000+</p>
-                <p className="text-xs text-stone/50 mt-1">Years of Heritage</p>
+                <p className="text-xl md:text-2xl font-bold text-gold font-mono">2000+</p>
+                <p className="text-[10px] md:text-xs text-stone/50 mt-1">Years of Heritage</p>
               </div>
-              <div className="w-px h-10 bg-gold/10" />
+              <div className="w-px h-8 md:h-10 bg-gold/10" />
               <div className="text-center">
-                <p className="text-2xl font-bold text-gold font-mono">19</p>
-                <p className="text-xs text-stone/50 mt-1">Curated Pieces</p>
+                <p className="text-xl md:text-2xl font-bold text-gold font-mono">18</p>
+                <p className="text-[10px] md:text-xs text-stone/50 mt-1">Curated Pieces</p>
               </div>
-              <div className="w-px h-10 bg-gold/10" />
+              <div className="w-px h-8 md:h-10 bg-gold/10" />
               <div className="text-center">
-                <p className="text-2xl font-bold text-gold font-mono">3</p>
-                <p className="text-xs text-stone/50 mt-1">Cinnabar Grades</p>
+                <p className="text-xl md:text-2xl font-bold text-gold font-mono">3</p>
+                <p className="text-[10px] md:text-xs text-stone/50 mt-1">Cinnabar Grades</p>
               </div>
             </div>
 
@@ -165,14 +165,14 @@ export default function HomePage() {
       <GalleryCarousel />
 
       {/* Categories */}
-      <section className="py-24 px-6">
+      <section className="py-16 md:py-24 px-4 md:px-6">
         <div className="max-w-7xl mx-auto">
           <SectionTitle
             label="Categories"
             title="Find Your Piece"
             subtitle="Every creation is rooted in Chinese tradition, crafted for the modern world."
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 mt-10 md:mt-16">
             {categories.map((cat) => {
               const count = products.filter((p) => p.category === cat.key).length;
               return (
@@ -201,14 +201,14 @@ export default function HomePage() {
       </section>
 
       {/* Featured */}
-      <section className="py-24 px-6 bg-white/[0.01]">
+      <section className="py-16 md:py-24 px-4 md:px-6 bg-white/[0.01]">
         <div className="max-w-7xl mx-auto">
           <SectionTitle
             label="Featured"
             title="Signature Pieces"
             subtitle="Our most sought-after creations, each with a story to tell."
           />
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-16">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6 mt-10 md:mt-16">
             {featured.map((p, i) => (
               <ProductCard key={p.id} product={p} index={i} />
             ))}
@@ -220,14 +220,14 @@ export default function HomePage() {
       </section>
 
       {/* Materials */}
-      <section className="py-24 px-6">
+      <section className="py-16 md:py-24 px-4 md:px-6">
         <div className="max-w-7xl mx-auto">
           <SectionTitle
             label="Materials"
             title="Three Grades of Cinnabar"
             subtitle="Understanding the differences between our cinnabar varieties."
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 md:gap-8 mt-10 md:mt-16">
             {materials.map((mat) => (
               <div
                 key={mat.name}
@@ -250,8 +250,8 @@ export default function HomePage() {
       </section>
 
       {/* Origin */}
-      <section className="py-24 px-6 bg-white/[0.01]">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+      <section className="py-16 md:py-24 px-4 md:px-6 bg-white/[0.01]">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-8 md:gap-16 items-center">
           <div className="space-y-8">
             <SectionTitle
               label="Origin"
@@ -289,14 +289,14 @@ export default function HomePage() {
       </section>
 
       {/* CTA */}
-      <section className="py-32 px-6 text-center relative overflow-hidden">
+      <section className="py-20 md:py-32 px-4 md:px-6 text-center relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-r from-cinnabar-dark/20 via-transparent to-gold-dark/20" />
-        <div className="relative z-10 max-w-2xl mx-auto space-y-8">
-          <h2 className="font-serif-sc font-black text-4xl md:text-5xl text-cream leading-tight">
+        <div className="relative z-10 max-w-2xl mx-auto space-y-5 md:space-y-8">
+          <h2 className="font-serif-sc font-black text-2xl md:text-5xl text-cream leading-tight">
             Carry a Piece of{" "}
             <span className="text-gradient-gold">Ancient China</span>
           </h2>
-          <p className="text-stone text-lg leading-relaxed">
+          <p className="text-stone text-sm md:text-lg leading-relaxed">
             Each piece is a bridge between past and present &mdash; protection,
             fortune, and beauty forged in cinnabar stone.
           </p>

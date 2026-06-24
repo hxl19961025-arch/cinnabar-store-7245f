@@ -23,15 +23,15 @@ const galleryImages = [
 
 export function GalleryCarousel() {
   return (
-    <section className="py-24 md:py-32 px-0 overflow-hidden">
-      <div className="max-w-7xl mx-auto px-6 mb-12">
-        <p className="text-gold/60 font-serif-sc tracking-[0.3em] text-xs uppercase mb-4">
+    <section className="py-16 md:py-32 px-0 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 mb-8 md:mb-12">
+        <p className="text-gold/60 font-serif-sc tracking-[0.3em] text-[10px] md:text-xs uppercase mb-3 md:mb-4">
           In The Making
         </p>
-        <h2 className="font-serif-sc font-bold text-3xl md:text-4xl text-cream leading-tight">
+        <h2 className="font-serif-sc font-bold text-2xl md:text-4xl text-cream leading-tight">
           Craft in Detail
         </h2>
-        <p className="text-stone text-sm mt-3 max-w-lg">
+        <p className="text-stone text-xs md:text-sm mt-2 md:mt-3 max-w-lg">
           Every piece is hand-selected and photographed in natural light.
           No filters, no retouching &mdash; just the raw beauty of cinnabar.
         </p>
@@ -45,11 +45,11 @@ export function GalleryCarousel() {
         <div className="absolute right-0 top-0 bottom-0 w-16 md:w-32 z-10 bg-gradient-to-l from-ink to-transparent pointer-events-none" />
 
         {/* Row 1 - forward */}
-        <div className="flex gap-3 md:gap-4 mb-3 md:mb-4 animate-scroll">
+        <div className="flex gap-2 md:gap-4 mb-2 md:mb-4 animate-scroll">
           {[...galleryImages, ...galleryImages].map((src, i) => (
             <div
               key={`r1-${i}`}
-              className="relative flex-shrink-0 h-48 md:h-64 w-48 md:w-64 rounded-xl overflow-hidden"
+              className="relative flex-shrink-0 h-32 md:h-64 w-32 md:w-64 rounded-lg md:rounded-xl overflow-hidden"
             >
               <Image
                 src={src}
@@ -64,11 +64,11 @@ export function GalleryCarousel() {
         </div>
 
         {/* Row 2 - reverse */}
-        <div className="flex gap-3 md:gap-4 animate-scroll-reverse">
+        <div className="flex gap-2 md:gap-4 animate-scroll-reverse">
           {[...galleryImages].reverse().map((src, i) => (
             <div
               key={`r2-${i}`}
-              className="relative flex-shrink-0 h-36 md:h-52 w-36 md:w-52 rounded-xl overflow-hidden"
+              className="relative flex-shrink-0 h-24 md:h-52 w-24 md:w-52 rounded-lg md:rounded-xl overflow-hidden"
             >
               <Image
                 src={src}
@@ -84,7 +84,7 @@ export function GalleryCarousel() {
           {[...galleryImages].reverse().map((src, i) => (
             <div
               key={`r2b-${i}`}
-              className="relative flex-shrink-0 h-36 md:h-52 w-36 md:w-52 rounded-xl overflow-hidden"
+              className="relative flex-shrink-0 h-24 md:h-52 w-24 md:w-52 rounded-lg md:rounded-xl overflow-hidden"
             >
               <Image
                 src={src}
